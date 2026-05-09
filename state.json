@@ -1,0 +1,60 @@
+{
+  "version": 8,
+  "files": {
+    "cli.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "comparator.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "renderer.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "utils.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "config.py": {
+      "name": "config.py",
+      "module": "utils",
+      "status": "completed",
+      "dependencies": [],
+      "failures": 1
+    },
+    "preprocessor.py": {
+      "name": "preprocessor.py",
+      "module": "core",
+      "status": "completed",
+      "dependencies": [],
+      "failures": 1
+    },
+    "input_handler.py": {
+      "name": "input_handler.py",
+      "module": "core",
+      "status": "completed",
+      "dependencies": [],
+      "failures": 1
+    },
+    "filter.py": {
+      "name": "filter.py",
+      "module": "core",
+      "status": "skipped",
+      "dependencies": [
+        "config.py"
+      ],
+      "failures": 2
+    }
+  },
+  "last_updated": "2026-05-09T16:46:42.096841"
+}
